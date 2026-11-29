@@ -12,17 +12,17 @@
             },
             "properties": {
                 "station": "Canungra",
-                "timestamp": "2026-11-29 13:30:00",
-                "timestamp_date": "2026-11-29T13:30:00+10:00",
+                "timestamp": "2026-11-29 22:30:00",
+                "timestamp_date": "2026-11-29T22:30:00+10:00",
                 "rainfall_mm": 0.0,
-                "humidity_%": 73,
-                "dew_point_C": 21.0,
-                "air_temp_C": 26.2,
-                "feels_like_C": 29.1,
-                "wind_dir": "NW",
-                "wind_speed_kmh": 7,
+                "humidity_%": 100,
+                "dew_point_C": 20.2,
+                "air_temp_C": 20.2,
+                "feels_like_C": 24.0,
+                "wind_dir": "CALM",
+                "wind_speed_kmh": 0,
                 "wind_gust_kmh": null,
-                "build_timestamp": 1795924338.6837015
+                "build_timestamp": 1795956787.8441978
             }
         },
         {
@@ -36,17 +36,17 @@
             },
             "properties": {
                 "station": "Amberley",
-                "timestamp": "2026-11-29 13:30:00",
-                "timestamp_date": "2026-11-29T13:30:00+10:00",
+                "timestamp": "2026-11-29 22:30:00",
+                "timestamp_date": "2026-11-29T22:30:00+10:00",
                 "rainfall_mm": 1.8,
-                "humidity_%": 73,
-                "dew_point_C": 22.6,
-                "air_temp_C": 27.9,
-                "feels_like_C": 31.2,
-                "wind_dir": "WNW",
-                "wind_speed_kmh": 9,
+                "humidity_%": 92,
+                "dew_point_C": 20.6,
+                "air_temp_C": 22.0,
+                "feels_like_C": 26.0,
+                "wind_dir": "CALM",
+                "wind_speed_kmh": 0,
                 "wind_gust_kmh": null,
-                "build_timestamp": 1795924339.687933
+                "build_timestamp": 1795956788.384716
             }
         },
         {
@@ -60,17 +60,17 @@
             },
             "properties": {
                 "station": "Greenbank",
-                "timestamp": "2026-11-29 13:30:00",
-                "timestamp_date": "2026-11-29T13:30:00+10:00",
+                "timestamp": "2026-11-29 22:30:00",
+                "timestamp_date": "2026-11-29T22:30:00+10:00",
                 "rainfall_mm": 8.0,
-                "humidity_%": 69,
-                "dew_point_C": 20.2,
-                "air_temp_C": 26.3,
-                "feels_like_C": 29.0,
-                "wind_dir": "WNW",
-                "wind_speed_kmh": 6,
+                "humidity_%": 96,
+                "dew_point_C": 21.2,
+                "air_temp_C": 21.9,
+                "feels_like_C": 26.2,
+                "wind_dir": "CALM",
+                "wind_speed_kmh": 0,
                 "wind_gust_kmh": null,
-                "build_timestamp": 1795924340.324212
+                "build_timestamp": 1795956789.3219469
             }
         },
         {
@@ -84,17 +84,17 @@
             },
             "properties": {
                 "station": "Tin Can Bay",
-                "timestamp": "2026-11-29 13:30:00",
-                "timestamp_date": "2026-11-29T13:30:00+10:00",
-                "rainfall_mm": 1.6,
-                "humidity_%": 86,
-                "dew_point_C": 23.8,
-                "air_temp_C": 26.3,
-                "feels_like_C": 31.3,
-                "wind_dir": "NNE",
-                "wind_speed_kmh": 4,
+                "timestamp": "2026-11-29 22:30:00",
+                "timestamp_date": "2026-11-29T22:30:00+10:00",
+                "rainfall_mm": 1.8,
+                "humidity_%": 96,
+                "dew_point_C": 22.1,
+                "air_temp_C": 22.8,
+                "feels_like_C": 27.2,
+                "wind_dir": "NNW",
+                "wind_speed_kmh": 2,
                 "wind_gust_kmh": null,
-                "build_timestamp": 1795924340.6911848
+                "build_timestamp": 1795956789.7799313
             }
         },
         {
@@ -108,17 +108,17 @@
             },
             "properties": {
                 "station": "Brisbane",
-                "timestamp": "2026-11-29 13:30:00",
-                "timestamp_date": "2026-11-29T13:30:00+10:00",
+                "timestamp": "2026-11-29 22:30:00",
+                "timestamp_date": "2026-11-29T22:30:00+10:00",
                 "rainfall_mm": 2.2,
-                "humidity_%": 64,
-                "dew_point_C": 19.6,
-                "air_temp_C": 27.0,
-                "feels_like_C": 29.4,
-                "wind_dir": "SW",
-                "wind_speed_kmh": 6,
+                "humidity_%": 92,
+                "dew_point_C": 22.5,
+                "air_temp_C": 23.9,
+                "feels_like_C": 28.5,
+                "wind_dir": "NNW",
+                "wind_speed_kmh": 2,
                 "wind_gust_kmh": null,
-                "build_timestamp": 1795924341.410617
+                "build_timestamp": 1795956790.2583253
             }
         }
     ]
